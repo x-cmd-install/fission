@@ -31,8 +31,8 @@ Overall score: **7.8 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 1/23 approved changesets -- score normalized to 0
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,953 · **Forks**: 795 · **Open issues**: 1,165 · **Contributors**: 176
+- **Stars**: 8,954 · **Forks**: 794 · **Open issues**: 1,165 · **Contributors**: 176
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 5 | 2 | 0 | 0 | 6 |
-| last60d | 2026-09-30 | 0 | 12 | 5 | 0 | 0 | 14 |
-| 90d | 2026-08-31 | 0 | 19 | 5 | 0 | 2 | 18 |
-| last180d | 2026-06-02 | 3 | 202 | 8 | 25 | 10 | 180 |
-| 360d | 2025-12-04 | 7 | 325 | 8 | 29 | 10 | 325 |
-| last720d | 2024-12-09 | 10 | 407 | 9 | 44 | 14 | 407 |
+| 30d | 2026-10-31 | 0 | 5 | 2 | 0 | 0 | 6 |
+| last60d | 2026-10-01 | 0 | 12 | 5 | 0 | 0 | 14 |
+| 90d | 2026-09-01 | 0 | 18 | 5 | 0 | 2 | 18 |
+| last180d | 2026-06-03 | 3 | 195 | 8 | 25 | 10 | 180 |
+| 360d | 2025-12-05 | 7 | 325 | 8 | 29 | 10 | 325 |
+| last720d | 2024-12-10 | 10 | 407 | 9 | 44 | 14 | 406 |
 
 ## Release assets
 
@@ -124,4 +124,4 @@ Install metadata for fission lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:49:31Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:39:47Z._
