@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,954 · **Forks**: 796 · **Open issues**: 1,166 · **Contributors**: 176
+- **Stars**: 8,956 · **Forks**: 796 · **Open issues**: 1,166 · **Contributors**: 176
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 5 | 2 | 0 | 1 | 6 |
-| last60d | 2026-10-06 | 0 | 12 | 4 | 0 | 1 | 14 |
-| 90d | 2026-09-06 | 0 | 18 | 5 | 0 | 2 | 18 |
-| last180d | 2026-06-08 | 2 | 182 | 8 | 25 | 11 | 180 |
-| 360d | 2025-12-10 | 7 | 324 | 8 | 29 | 11 | 325 |
-| last720d | 2024-12-15 | 10 | 406 | 9 | 44 | 15 | 406 |
+| 30d | 2026-11-06 | 0 | 5 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 0 | 12 | 4 | 0 | 1 | 0 |
+| 90d | 2026-09-07 | 0 | 18 | 5 | 0 | 2 | 0 |
+| last180d | 2026-06-09 | 2 | 178 | 8 | 25 | 11 | 0 |
+| 360d | 2025-12-11 | 7 | 323 | 8 | 28 | 11 | 0 |
+| last720d | 2024-12-16 | 10 | 406 | 9 | 44 | 15 | 406 |
 
 ## Release assets
 
@@ -124,4 +124,4 @@ Install metadata for fission lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:21:44Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:30:48Z._
