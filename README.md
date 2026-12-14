@@ -26,7 +26,7 @@ Total: **231,729** lines of code across **1474** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.8 / 10**
+Overall score: **7.7 / 10**
 
 Lowest-scoring checks:
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last60d | 2026-10-14 | 0 | 8 | 6 | 0 | 1 | 8 |
-| 90d | 2026-09-14 | 0 | 14 | 7 | 0 | 2 | 14 |
-| last180d | 2026-06-16 | 1 | 166 | 10 | 24 | 11 | 135 |
-| 360d | 2025-12-18 | 6 | 315 | 10 | 27 | 11 | 309 |
-| last720d | 2024-12-23 | 10 | 403 | 11 | 44 | 15 | 406 |
+| 30d | 2026-11-14 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-10-15 | 0 | 7 | 5 | 0 | 1 | 8 |
+| 90d | 2026-09-15 | 0 | 12 | 7 | 0 | 2 | 14 |
+| last180d | 2026-06-17 | 1 | 165 | 10 | 24 | 11 | 135 |
+| 360d | 2025-12-19 | 5 | 315 | 10 | 27 | 11 | 309 |
+| last720d | 2024-12-24 | 10 | 403 | 11 | 44 | 15 | 404 |
 
 ## Release assets
 
@@ -124,4 +124,4 @@ Install metadata for fission lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:46:16Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:56:34Z._
