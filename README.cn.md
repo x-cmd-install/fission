@@ -31,8 +31,8 @@ x install fission
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 1/25 approved changesets -- score normalized to 0
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## 源代码
 
@@ -58,12 +58,12 @@ x install fission
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 6 | 5 | 0 | 1 | 6 |
-| last60d | 2026-10-21 | 0 | 12 | 6 | 0 | 1 | 14 |
-| 90d | 2026-09-21 | 0 | 18 | 8 | 0 | 2 | 20 |
-| last180d | 2026-06-23 | 0 | 137 | 11 | 24 | 10 | 141 |
-| 360d | 2025-12-25 | 5 | 317 | 11 | 26 | 11 | 315 |
-| last720d | 2024-12-30 | 10 | 403 | 12 | 44 | 14 | 406 |
+| 30d | 2026-11-21 | 0 | 6 | 5 | 0 | 1 | 6 |
+| last60d | 2026-10-22 | 0 | 12 | 5 | 0 | 1 | 12 |
+| 90d | 2026-09-22 | 0 | 18 | 8 | 0 | 2 | 20 |
+| last180d | 2026-06-24 | 0 | 136 | 11 | 23 | 9 | 124 |
+| 360d | 2025-12-26 | 5 | 317 | 11 | 26 | 11 | 312 |
+| last720d | 2024-12-31 | 10 | 403 | 12 | 44 | 14 | 402 |
 
 ## Release 资产
 
@@ -124,4 +124,4 @@ fission 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:54:35Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:17:16Z._
