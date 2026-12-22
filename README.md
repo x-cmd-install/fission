@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,960 · **Forks**: 793 · **Open issues**: 1,166 · **Contributors**: 176
+- **Stars**: 8,958 · **Forks**: 793 · **Open issues**: 1,166 · **Contributors**: 176
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 6 | 5 | 0 | 1 | 6 |
-| last60d | 2026-10-22 | 0 | 12 | 5 | 0 | 1 | 12 |
-| 90d | 2026-09-22 | 0 | 18 | 8 | 0 | 2 | 20 |
-| last180d | 2026-06-24 | 0 | 136 | 11 | 23 | 9 | 124 |
-| 360d | 2025-12-26 | 5 | 317 | 11 | 26 | 11 | 312 |
-| last720d | 2024-12-31 | 10 | 403 | 12 | 44 | 14 | 402 |
+| 30d | 2026-11-22 | 0 | 6 | 5 | 0 | 1 | 6 |
+| last60d | 2026-10-23 | 0 | 12 | 5 | 0 | 1 | 12 |
+| 90d | 2026-09-23 | 0 | 18 | 8 | 0 | 2 | 20 |
+| last180d | 2026-06-25 | 0 | 136 | 10 | 23 | 9 | 124 |
+| 360d | 2025-12-27 | 5 | 317 | 11 | 26 | 11 | 312 |
+| last720d | 2025-01-01 | 10 | 403 | 12 | 44 | 14 | 402 |
 
 ## Release assets
 
@@ -115,6 +115,14 @@ Lowest-scoring checks:
 | [reporter_1.27.0_linux_arm64.sbom.json](https://github.com/fission/fission/releases/download/v1.27.0/reporter_1.27.0_linux_arm64.sbom.json) | 50.9 KiB | `native/linux/arm64` |
 | [reporter_1.27.0_linux_arm64.sbom.json.sig.bundle](https://github.com/fission/fission/releases/download/v1.27.0/reporter_1.27.0_linux_arm64.sbom.json.sig.bundle) | 10.0 KiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/fission). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.27.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for fission lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fission` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -124,4 +132,4 @@ Install metadata for fission lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:17:16Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:45:59Z._
