@@ -14,15 +14,15 @@ x install fission
 
 ## Code insight
 
-Total: **231,831** lines of code across **1476** files in the top 5 languages.
+Total: **237,937** lines of code across **1646** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 157,439 | 43,395 | 25,378 | 1283 |
-| Yaml | 60,312 | 2,077 | 444 | 155 |
+| Go | 162,213 | 43,486 | 25,659 | 1307 |
+| Yaml | 60,342 | 2,085 | 444 | 156 |
 | Json | 10,287 | 0 | 0 | 9 |
-| Pan | 2,034 | 90 | 47 | 9 |
-| Sh | 663 | 178 | 173 | 20 |
+| Pan | 2,056 | 91 | 43 | 9 |
+| ForgeConfig | 1,349 | 0 | 0 | 165 |
 
 ## OpenSSF Scorecard
 
@@ -30,9 +30,9 @@ Overall score: **7.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/25 approved changesets -- score normalized to 0
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Code-Review** (0/10) — Found 1/28 approved changesets -- score normalized to 0
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.27.0` (2026-06-22)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-23
 - **Assets in release**: 45
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 1843 · **Open PRs**: 12 · **Closed issues**: 1123 · **Open issues**: 43 · **Commits**: 2187
+- **Releases**: 86 · **Merged PRs**: 1862 · **Open PRs**: 12 · **Closed issues**: 1123 · **Open issues**: 43 · **Commits**: 2206
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 6 | 5 | 0 | 1 | 6 |
-| last60d | 2026-10-23 | 0 | 12 | 5 | 0 | 1 | 12 |
-| 90d | 2026-09-23 | 0 | 18 | 8 | 0 | 2 | 20 |
-| last180d | 2026-06-25 | 0 | 136 | 10 | 23 | 9 | 124 |
-| 360d | 2025-12-27 | 5 | 317 | 11 | 26 | 11 | 312 |
-| last720d | 2025-01-01 | 10 | 403 | 12 | 44 | 14 | 402 |
+| 30d | 2026-11-23 | 0 | 25 | 5 | 0 | 1 | 25 |
+| last60d | 2026-10-24 | 0 | 31 | 5 | 0 | 1 | 31 |
+| 90d | 2026-09-24 | 0 | 37 | 8 | 0 | 2 | 39 |
+| last180d | 2026-06-26 | 0 | 151 | 10 | 23 | 9 | 143 |
+| 360d | 2025-12-28 | 5 | 336 | 11 | 26 | 11 | 331 |
+| last720d | 2025-01-02 | 10 | 422 | 12 | 43 | 14 | 419 |
 
 ## Release assets
 
@@ -115,14 +115,6 @@ Lowest-scoring checks:
 | [reporter_1.27.0_linux_arm64.sbom.json](https://github.com/fission/fission/releases/download/v1.27.0/reporter_1.27.0_linux_arm64.sbom.json) | 50.9 KiB | `native/linux/arm64` |
 | [reporter_1.27.0_linux_arm64.sbom.json.sig.bundle](https://github.com/fission/fission/releases/download/v1.27.0/reporter_1.27.0_linux_arm64.sbom.json.sig.bundle) | 10.0 KiB | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/fission). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.27.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for fission lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fission` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -132,4 +124,4 @@ Install metadata for fission lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:45:59Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:57:44Z._
