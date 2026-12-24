@@ -1,3 +1,25 @@
+- repo: nix_stable_25_11
+  srcname: fission
+  visiblename: fission
+  version: 1.21.0
+  origversion: null
+  status: outdated
+  summary: Cli used by end user to interact Fission
+  maintainers:
+    - i@never.pet
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: fission
+  visiblename: fission
+  version: 1.21.0
+  origversion: null
+  status: outdated
+  summary: Cli used by end user to interact Fission
+  maintainers:
+    - i@never.pet
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: fission-bin
   binname: fission-bin
@@ -39,28 +61,6 @@
     - i@never.pet
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: fission
-  visiblename: fission
-  version: 1.21.0
-  origversion: null
-  status: outdated
-  summary: Cli used by end user to interact Fission
-  maintainers:
-    - i@never.pet
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: fission
-  visiblename: fission
-  version: 1.21.0
-  origversion: null
-  status: outdated
-  summary: Cli used by end user to interact Fission
-  maintainers:
-    - i@never.pet
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: fission
   visiblename: fission
@@ -94,3 +94,15 @@
     - i@never.pet
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: fission-bin
+  binname: fission-bin
+  visiblename: fission-bin
+  version: v1.22.0
+  origversion: v1.22.0-1
+  status: outdated
+  summary: Fast and Simple Serverless Functions for Kubernetes
+  maintainers:
+    - arbitar@aur
+  licenses:
+    - Apache
