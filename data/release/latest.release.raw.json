@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10083,
       "digest": "sha256:c3e3b2df6244be5de4e924cdd080a77884865ce3432f9386040703f607682242",
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2026-06-22T12:13:56Z",
       "updated_at": "2026-06-22T12:13:57Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/builder_1.27.0_linux_arm64.sbom.json.sig.bundle"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2069,
       "digest": "sha256:a2709eda1c4b461612c4bc183590237271f4628cc82fd7d01b18ad1b37aa12dd",
-      "download_count": 835,
+      "download_count": 840,
       "created_at": "2026-06-22T12:13:55Z",
       "updated_at": "2026-06-22T12:13:55Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/checksums.txt"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10319,
       "digest": "sha256:d45918b1e04fbb324120d554b4045dde795d3a85f2b79ac34b0e09e49ebd6ce4",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-06-22T12:13:56Z",
       "updated_at": "2026-06-22T12:13:56Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fetcher_1.27.0_linux_amd64.sbom.json.sig.bundle"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 10187,
       "digest": "sha256:72e072f2f75f999070b68e5164dea8612724dbbdb0faa8b28e41f6afb149a82c",
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2026-06-22T12:13:57Z",
       "updated_at": "2026-06-22T12:13:57Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fetcher_1.27.0_linux_arm64.sbom.json.sig.bundle"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 70774768,
       "digest": "sha256:2e0b28f4a42b0c3c00257370a78a6a313115217eac83211e76e45c30bdb93e33",
-      "download_count": 72,
+      "download_count": 73,
       "created_at": "2026-06-22T12:13:49Z",
       "updated_at": "2026-06-22T12:13:52Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission-v1.27.0-darwin-amd64"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 10219,
       "digest": "sha256:c32562ef330d698f6b989822c9585302480ec5d39f67784a5e6b33d896f499aa",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-06-22T12:13:55Z",
       "updated_at": "2026-06-22T12:13:56Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission-v1.27.0-darwin-amd64.sig.bundle"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 69107874,
       "digest": "sha256:69eb82c53945ae8bdd5842933a88459b7004fe8eb2f0ab1c3de0a814e04ca9e9",
-      "download_count": 1658,
+      "download_count": 1664,
       "created_at": "2026-06-22T12:13:52Z",
       "updated_at": "2026-06-22T12:13:54Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission-v1.27.0-linux-amd64"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 64290978,
       "digest": "sha256:13e2bde4bab4b447bb04ed202970338463005a9df0aa787075467b09d2a8b397",
-      "download_count": 752,
+      "download_count": 759,
       "created_at": "2026-06-22T12:13:49Z",
       "updated_at": "2026-06-22T12:13:52Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission-v1.27.0-linux-arm64"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 70871552,
       "digest": "sha256:4b06bffa713eaef73b169b79acb5f55092e068eb7c3253440ab8001ed9bef8a8",
-      "download_count": 1249,
+      "download_count": 1286,
       "created_at": "2026-06-22T12:13:49Z",
       "updated_at": "2026-06-22T12:13:52Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission-v1.27.0-windows-amd64.exe"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 10287,
       "digest": "sha256:494b9d936b6e39bbb8d8f7910e6f3081b3c11e7872404f6f0e42c5f5e26184bf",
-      "download_count": 25,
+      "download_count": 28,
       "created_at": "2026-06-22T12:13:58Z",
       "updated_at": "2026-06-22T12:13:58Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission.exe_1.27.0_windows_amd64.sbom.json.sig.bundle"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 10219,
       "digest": "sha256:56361f85edcf6d943ef63c650d94554de69713644e4f40bb03e68fee2b857dc0",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-06-22T12:13:57Z",
       "updated_at": "2026-06-22T12:13:58Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission_1.27.0_darwin_amd64.sbom.json.sig.bundle"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 10235,
       "digest": "sha256:e8ef3946aa025f64747470d280d4043e0ffe6c39b72b2ba7719b8b91ccde3b2c",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-06-22T12:13:58Z",
       "updated_at": "2026-06-22T12:13:58Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission_1.27.0_darwin_arm64.sbom.json.sig.bundle"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 266127,
       "digest": "sha256:09a246e37bd805f81488b6ac01ba8975d8bb9ebfd5d9bedf637f6b081b73b217",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-06-22T12:13:54Z",
       "updated_at": "2026-06-22T12:13:55Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission_1.27.0_linux_arm64.sbom.json"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 10123,
       "digest": "sha256:df987cfa6565ceb03a689823105157bb5c3f2153e68b649027b747980396d6bf",
-      "download_count": 109,
+      "download_count": 119,
       "created_at": "2026-06-22T12:13:57Z",
       "updated_at": "2026-06-22T12:13:58Z",
       "browser_download_url": "https://github.com/fission/fission/releases/download/v1.27.0/fission_1.27.0_linux_arm64.sbom.json.sig.bundle"
