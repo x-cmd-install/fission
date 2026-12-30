@@ -14,23 +14,23 @@ x install fission
 
 ## Code insight
 
-Total: **265,864** lines of code across **2379** files in the top 5 languages.
+Total: **266,905** lines of code across **2410** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 182,954 | 44,034 | 26,767 | 1407 |
+| Go | 183,777 | 44,006 | 26,801 | 1414 |
 | Yaml | 63,006 | 2,100 | 502 | 158 |
 | Json | 10,287 | 0 | 0 | 9 |
-| ForgeConfig | 5,853 | 0 | 0 | 796 |
+| ForgeConfig | 6,071 | 0 | 0 | 820 |
 | Pan | 2,070 | 91 | 43 | 9 |
 
 ## OpenSSF Scorecard
 
-Overall score: **8 / 10**
+Overall score: **7.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/28 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.27.0` (2026-06-22)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-30
 - **Assets in release**: 45
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 1919 · **Open PRs**: 10 · **Closed issues**: 1129 · **Open issues**: 37 · **Commits**: 2263
+- **Releases**: 86 · **Merged PRs**: 1926 · **Open PRs**: 9 · **Closed issues**: 1129 · **Open issues**: 37 · **Commits**: 2270
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 81 | 5 | 1 | 0 | 82 |
-| last60d | 2026-10-30 | 0 | 86 | 5 | 1 | 0 | 88 |
-| 90d | 2026-09-30 | 0 | 94 | 6 | 1 | 0 | 96 |
-| last180d | 2026-07-02 | 0 | 202 | 8 | 27 | 5 | 199 |
-| 360d | 2026-01-03 | 5 | 391 | 9 | 32 | 5 | 386 |
-| last720d | 2025-01-08 | 10 | 473 | 10 | 49 | 8 | 472 |
+| 30d | 2026-11-30 | 0 | 88 | 4 | 1 | 0 | 89 |
+| last60d | 2026-10-31 | 0 | 93 | 4 | 1 | 0 | 95 |
+| 90d | 2026-10-01 | 0 | 101 | 5 | 1 | 0 | 103 |
+| last180d | 2026-07-03 | 0 | 209 | 7 | 27 | 5 | 206 |
+| 360d | 2026-01-04 | 5 | 397 | 8 | 32 | 5 | 393 |
+| last720d | 2025-01-09 | 10 | 480 | 9 | 49 | 8 | 477 |
 
 ## Release assets
 
@@ -115,6 +115,14 @@ Lowest-scoring checks:
 | [reporter_1.27.0_linux_arm64.sbom.json](https://github.com/fission/fission/releases/download/v1.27.0/reporter_1.27.0_linux_arm64.sbom.json) | 50.9 KiB | `native/linux/arm64` |
 | [reporter_1.27.0_linux_arm64.sbom.json.sig.bundle](https://github.com/fission/fission/releases/download/v1.27.0/reporter_1.27.0_linux_arm64.sbom.json.sig.bundle) | 10.0 KiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/fission). **1** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.27.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for fission lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fission` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -124,4 +132,4 @@ Install metadata for fission lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:48:55Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:06:56Z._
