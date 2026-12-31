@@ -14,14 +14,14 @@ x install fission
 
 ## Code insight
 
-Total: **266,905** lines of code across **2410** files in the top 5 languages.
+Total: **269,334** lines of code across **2478** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 183,777 | 44,006 | 26,801 | 1414 |
-| Yaml | 63,006 | 2,100 | 502 | 158 |
+| Go | 185,563 | 44,079 | 26,889 | 1421 |
+| Yaml | 63,021 | 2,100 | 502 | 158 |
 | Json | 10,287 | 0 | 0 | 9 |
-| ForgeConfig | 6,071 | 0 | 0 | 820 |
+| ForgeConfig | 6,699 | 0 | 0 | 881 |
 | Pan | 2,070 | 91 | 43 | 9 |
 
 ## OpenSSF Scorecard
@@ -31,8 +31,8 @@ Overall score: **7.9 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.27.0` (2026-06-22)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 45
 
 ## Popularity
 
-- **Stars**: 8,960 · **Forks**: 794 · **Open issues**: 1,166 · **Contributors**: 176
+- **Stars**: 8,960 · **Forks**: 795 · **Open issues**: 1,166 · **Contributors**: 176
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 1926 · **Open PRs**: 9 · **Closed issues**: 1129 · **Open issues**: 37 · **Commits**: 2270
+- **Releases**: 86 · **Merged PRs**: 1937 · **Open PRs**: 11 · **Closed issues**: 1129 · **Open issues**: 37 · **Commits**: 2281
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 88 | 4 | 1 | 0 | 89 |
-| last60d | 2026-10-31 | 0 | 93 | 4 | 1 | 0 | 95 |
-| 90d | 2026-10-01 | 0 | 101 | 5 | 1 | 0 | 103 |
-| last180d | 2026-07-03 | 0 | 209 | 7 | 27 | 5 | 206 |
-| 360d | 2026-01-04 | 5 | 397 | 8 | 32 | 5 | 393 |
-| last720d | 2025-01-09 | 10 | 480 | 9 | 49 | 8 | 477 |
+| 30d | 2026-12-01 | 0 | 99 | 6 | 0 | 0 | 100 |
+| last60d | 2026-11-01 | 0 | 104 | 6 | 1 | 0 | 106 |
+| 90d | 2026-10-02 | 0 | 112 | 7 | 1 | 0 | 114 |
+| last180d | 2026-07-04 | 0 | 220 | 9 | 27 | 5 | 217 |
+| 360d | 2026-01-05 | 5 | 408 | 10 | 32 | 5 | 404 |
+| last720d | 2025-01-10 | 10 | 490 | 11 | 49 | 8 | 488 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for fission lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:06:56Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:13:08Z._

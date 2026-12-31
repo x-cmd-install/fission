@@ -14,14 +14,14 @@ x install fission
 
 ## 代码洞察
 
-合计: **266,905** 行代码（覆盖前 5 种语言、共 **2410** 个文件）。
+合计: **269,334** 行代码（覆盖前 5 种语言、共 **2478** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 183,777 | 44,006 | 26,801 | 1414 |
-| Yaml | 63,006 | 2,100 | 502 | 158 |
+| Go | 185,563 | 44,079 | 26,889 | 1421 |
+| Yaml | 63,021 | 2,100 | 502 | 158 |
 | Json | 10,287 | 0 | 0 | 9 |
-| ForgeConfig | 6,071 | 0 | 0 | 820 |
+| ForgeConfig | 6,699 | 0 | 0 | 881 |
 | Pan | 2,070 | 91 | 43 | 9 |
 
 ## OpenSSF Scorecard 评分
@@ -31,8 +31,8 @@ x install fission
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install fission
 ## 发布
 
 - **最新版本**: `v1.27.0` (2026-06-22)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 45 个
 
 ## 流行度
 
-- **Star**: 8,960 · **Fork**: 794 · **开放 issue**: 1,166 · **贡献者**: 176
+- **Star**: 8,960 · **Fork**: 795 · **开放 issue**: 1,166 · **贡献者**: 176
 
 ## 累计统计
 
-- **发布数**: 86 · **已合并 PR**: 1926 · **开放 PR**: 9 · **已关闭 issue**: 1129 · **开放 issue**: 37 · **提交数**: 2270
+- **发布数**: 86 · **已合并 PR**: 1937 · **开放 PR**: 11 · **已关闭 issue**: 1129 · **开放 issue**: 37 · **提交数**: 2281
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 88 | 4 | 1 | 0 | 89 |
-| last60d | 2026-10-31 | 0 | 93 | 4 | 1 | 0 | 95 |
-| 90d | 2026-10-01 | 0 | 101 | 5 | 1 | 0 | 103 |
-| last180d | 2026-07-03 | 0 | 209 | 7 | 27 | 5 | 206 |
-| 360d | 2026-01-04 | 5 | 397 | 8 | 32 | 5 | 393 |
-| last720d | 2025-01-09 | 10 | 480 | 9 | 49 | 8 | 477 |
+| 30d | 2026-12-01 | 0 | 99 | 6 | 0 | 0 | 100 |
+| last60d | 2026-11-01 | 0 | 104 | 6 | 1 | 0 | 106 |
+| 90d | 2026-10-02 | 0 | 112 | 7 | 1 | 0 | 114 |
+| last180d | 2026-07-04 | 0 | 220 | 9 | 27 | 5 | 217 |
+| 360d | 2026-01-05 | 5 | 408 | 10 | 32 | 5 | 404 |
+| last720d | 2025-01-10 | 10 | 490 | 11 | 49 | 8 | 488 |
 
 ## Release 资产
 
@@ -132,4 +132,4 @@ fission 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:06:57Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:13:09Z._
