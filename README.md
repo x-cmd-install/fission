@@ -14,14 +14,14 @@ x install fission
 
 ## Code insight
 
-Total: **269,334** lines of code across **2478** files in the top 5 languages.
+Total: **271,404** lines of code across **2538** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 185,563 | 44,079 | 26,889 | 1421 |
+| Go | 187,441 | 44,122 | 27,020 | 1433 |
 | Yaml | 63,021 | 2,100 | 502 | 158 |
 | Json | 10,287 | 0 | 0 | 9 |
-| ForgeConfig | 6,699 | 0 | 0 | 881 |
+| ForgeConfig | 6,891 | 0 | 0 | 929 |
 | Pan | 2,070 | 91 | 43 | 9 |
 
 ## OpenSSF Scorecard
@@ -30,7 +30,7 @@ Overall score: **7.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/28 approved changesets -- score normalized to 0
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.27.0` (2026-06-22)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 45
 
 ## Popularity
 
-- **Stars**: 8,960 · **Forks**: 795 · **Open issues**: 1,166 · **Contributors**: 176
+- **Stars**: 8,961 · **Forks**: 794 · **Open issues**: 1,166 · **Contributors**: 176
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 1937 · **Open PRs**: 11 · **Closed issues**: 1129 · **Open issues**: 37 · **Commits**: 2281
+- **Releases**: 86 · **Merged PRs**: 1953 · **Open PRs**: 8 · **Closed issues**: 1129 · **Open issues**: 37 · **Commits**: 2297
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 99 | 6 | 0 | 0 | 100 |
-| last60d | 2026-11-01 | 0 | 104 | 6 | 1 | 0 | 106 |
-| 90d | 2026-10-02 | 0 | 112 | 7 | 1 | 0 | 114 |
-| last180d | 2026-07-04 | 0 | 220 | 9 | 27 | 5 | 217 |
-| 360d | 2026-01-05 | 5 | 408 | 10 | 32 | 5 | 404 |
-| last720d | 2025-01-10 | 10 | 490 | 11 | 49 | 8 | 488 |
+| 30d | 2026-12-02 | 0 | 115 | 3 | 0 | 0 | 116 |
+| last60d | 2026-11-02 | 0 | 120 | 3 | 1 | 0 | 122 |
+| 90d | 2026-10-03 | 0 | 128 | 4 | 1 | 0 | 130 |
+| last180d | 2026-07-05 | 0 | 236 | 6 | 27 | 5 | 233 |
+| 360d | 2026-01-06 | 5 | 424 | 7 | 32 | 5 | 420 |
+| last720d | 2025-01-11 | 10 | 506 | 8 | 49 | 8 | 504 |
 
 ## Release assets
 
@@ -115,14 +115,6 @@ Lowest-scoring checks:
 | [reporter_1.27.0_linux_arm64.sbom.json](https://github.com/fission/fission/releases/download/v1.27.0/reporter_1.27.0_linux_arm64.sbom.json) | 50.9 KiB | `native/linux/arm64` |
 | [reporter_1.27.0_linux_arm64.sbom.json.sig.bundle](https://github.com/fission/fission/releases/download/v1.27.0/reporter_1.27.0_linux_arm64.sbom.json.sig.bundle) | 10.0 KiB | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/fission). **1** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.27.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for fission lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fission` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -132,4 +124,4 @@ Install metadata for fission lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:13:08Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:58:42Z._
